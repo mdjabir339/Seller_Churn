@@ -37,4 +37,4 @@ This project uses a structured feature engineering pipeline to derive seller-lev
 ## Dataset
 
 - **Primary Dataset:** Brazilian E-Commerce Public Dataset (Olist)
-- **Scope:** Seller
+- **Scope:** Seller-level churn prediction
