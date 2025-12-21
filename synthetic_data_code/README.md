@@ -10,11 +10,11 @@ The workflow reflects a **realistic, iterative research process**, including syn
 - **Source dataset (Brazilian E-Commerce / Olist):**  
   Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
 
-- **Original seller-level dataset (processed from Olist):**  
-  Used to construct behavioural features and psychological proxies (PV, PU, SAT)
+- **Original seller dataset (processed from Olist):**  
+  Google Drive: https://drive.google.com/drive/folders/15XQg8GPcsiD5c4Ntu8nrbjxVvVm6pRt7?usp=sharing
 
-- **Synthetic 1M-seller dataset:**  
-  Generated from the original seller-level data to enable scalability experiments
+- **Main data folder (all datasets):**  
+  Google Drive: https://drive.google.com/drive/folders/1mXF0FGAoMBV12Te48n_W9sm4Qq0GWzGz?usp=sharing
 
 ---
 
