@@ -6,6 +6,27 @@ The project focuses on predicting seller churn in online marketplaces by combini
 
 ---
 
+## Data Availability
+
+Due to size and privacy constraints, the datasets used in this study are not hosted directly in this repository. All data required to reproduce the experiments is available via the links below.
+
+- **Source dataset (Brazilian E-Commerce / Olist):**  
+  Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+- **Original seller dataset (processed from Olist):**  
+  Google Drive: https://drive.google.com/drive/folders/15XQg8GPcsiD5c4Ntu8nrbjxVvVm6pRt7?usp=sharing
+
+- **Synthetic large-scale dataset (1M sellers):**  
+  Google Drive: https://drive.google.com/drive/folders/1904TJL_M9A_Luer8KMpEy8ma5hqpIJCL?usp=sharing
+
+- **Main data folder (all datasets):**  
+  Google Drive: https://drive.google.com/drive/folders/1mXF0FGAoMBV12Te48n_W9sm4Qq0GWzGz?usp=sharing
+
+The provided scripts can be executed after downloading the datasets and placing them in the appropriate local paths as described in the code.  
+All data usage follows the original dataset’s licensing terms and is intended solely for academic research.
+
+---
+
 ## Overview
 
 Online marketplaces depend on third-party sellers, and seller churn can negatively affect platform revenue, variety, and buyer satisfaction. Traditional churn models mostly depend on behavioural signals and often fail to explain *why* sellers will leave.
