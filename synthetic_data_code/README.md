@@ -22,7 +22,6 @@ The workflow reflects a **realistic, iterative research process**, including syn
 
 The repository consists of the following scripts and files:
 
-- `Final_seller_features_1m_realistic_v5.csv`
 - `Final_teacher_tabpfn.py`
 - `all_model_Final_train_1M.py`
 - `Capability_Graphs_RF.py`
