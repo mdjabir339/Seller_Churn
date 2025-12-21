@@ -93,17 +93,3 @@ This file represents the **final dataset** used for analysis and discussion in t
 These figures summarise churn probabilities and churn reasons across all models.
 
 ---
-
-## Reproducible Run Order (Clean Environment)
-
-To fully reproduce the results from scratch, the scripts should be executed in the following logical order:
-
-```text
-build_features.py
-→ train_models.py
-→ feature_importance_analysis.py
-→ predict_churn_with_reason.py
-→ all_models_predict_churn_with_reason.py
-→ train_new_model_comparison.py
-→ plot_model_comparison.py
-→ visualize_all_models_results.py
