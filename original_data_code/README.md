@@ -5,6 +5,19 @@ The workflow reflects a **realistic, iterative research process**, including exp
 
 ---
 
+## Data Availability
+
+- **Source dataset (Brazilian E-Commerce / Olist):**  
+  Kaggle: https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
+
+- **Original seller dataset (processed from Olist):**  
+  Google Drive: https://drive.google.com/drive/folders/15XQg8GPcsiD5c4Ntu8nrbjxVvVm6pRt7?usp=sharing
+
+- **Main data folder (all datasets):**  
+  Google Drive: https://drive.google.com/drive/folders/1mXF0FGAoMBV12Te48n_W9sm4Qq0GWzGz?usp=sharing
+
+---
+
 ## Repository Contents
 
 The repository consists of the following scripts:
