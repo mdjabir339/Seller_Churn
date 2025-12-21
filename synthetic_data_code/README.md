@@ -3,6 +3,8 @@
 This repository contains the full experimental pipeline used for **large-scale seller churn prediction and churn reason generation** on a synthetic dataset of **1,000,000 sellers**.  
 The workflow reflects a **realistic, iterative research process**, including synthetic data construction, teacher–student modelling, large-scale model evaluation, capability analysis, and final churn reason assignment.
 
+The synthetic dataset was generated using custom Python code during the data preparation phase. The exact code is not a single standalone script but part of the data engineering workflow that produced Final_seller_features_1m_realistic_v5.csv
+
 ---
 
 ## Data Availability
