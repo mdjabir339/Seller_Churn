@@ -1,5 +1,4 @@
 # ======================================================
-# SELLER CHURN MODEL COMPARISON
 # Logistic Regression | Random Forest | XGBoost
 # Behavioral vs Behavioral + Perceptual (PV, PU, SAT)
 # ======================================================
@@ -84,3 +83,4 @@ print(table.to_string(index=False))
 # 8️⃣ Save results to CSV
 table.to_csv("model_comparison_results_xgb.csv", index=False)
 print("\nResults saved to: model_comparison_results_xgb.csv")
+
