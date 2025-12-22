@@ -1,7 +1,5 @@
 # ======================================================
 # 📊 VISUAL ANALYSIS: ALL MODEL CHURN PREDICTIONS
-# Input: all_models_seller_features_with_churn_reason.csv
-# Output: churn reason distribution + model correlation heatmap
 # ======================================================
 
 import pandas as pd
@@ -54,3 +52,4 @@ for col in model_cols:
     print(f"{col}: {df[col].mean():.3f}")
 
 print("\n✅ Visualizations completed successfully!")
+
