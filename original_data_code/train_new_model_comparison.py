@@ -1,5 +1,4 @@
 # ======================================================
-# 🧠 FINAL MODEL COMPARISON SCRIPT (GPU SAFE + BOTH TABPFN VERSIONS)
 # Logistic Regression | Random Forest | XGBoost | TabPFN
 # Behavioral vs Behavioral + PV, PU, SAT
 # ======================================================
@@ -181,3 +180,4 @@ print(table.to_string(index=False))
 output_path = r"C:\Users\mdjab\Downloads\Master_Thesis\seller-churn\new_model_comparison_results.csv"
 table.to_csv(output_path, index=False)
 print(f"\n✅ Results saved to: {output_path}")
+
