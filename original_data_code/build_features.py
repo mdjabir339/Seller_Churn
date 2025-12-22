@@ -3,7 +3,7 @@ import numpy as np
 import duckdb
 from pathlib import Path
 
-# === YOUR FOLDER ===
+# === Data ===
 DATA_DIR = Path(r"C:\Users\mdjab\Downloads\Master_Thesis\seller-churn")
 
 SNAPSHOT_MONTH = "2018-06-01"   # choose your snapshot
@@ -17,7 +17,7 @@ order_items = str(DATA_DIR / "olist_order_items_dataset.csv")
 order_reviews = str(DATA_DIR / "olist_order_reviews_dataset.csv")
 sellers = str(DATA_DIR / "olist_sellers_dataset.csv")
 
-# If a file name differs, rename it or change here.
+# Update path
 
 con.execute(f"""
 CREATE OR REPLACE TABLE orders AS
@@ -224,3 +224,4 @@ final = label.reset_index()[[
 out = DATA_DIR / "seller_features.csv"
 final.to_csv(out, index=False)
 print(f"Saved {out} with {len(final)} rows.")
+
