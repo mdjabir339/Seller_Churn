@@ -11,7 +11,7 @@ from xgboost import XGBClassifier
 from sklearn.model_selection import train_test_split
 from sklearn.preprocessing import StandardScaler
 
-# 1️⃣ Load your dataset
+# 1️⃣ Load dataset
 df = pd.read_csv(r"C:\Users\mdjab\Downloads\Master_Thesis\seller-churn\seller_features.csv")
 
 # 2️⃣ Define feature sets
@@ -93,3 +93,4 @@ plt.savefig("feature_importance_comparison.png", dpi=300, bbox_inches="tight")
 plt.show()
 
 print("\n✅ Feature importance chart saved as 'feature_importance_comparison.png'")
+
