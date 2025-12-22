@@ -8,7 +8,7 @@ import matplotlib.pyplot as plt
 import warnings
 warnings.filterwarnings("ignore")
 
-# 1️⃣ Load your saved model comparison results
+# 1️⃣ Load saved model comparison results
 # Change the path below if needed
 df = pd.read_csv(r"C:\Users\mdjab\Downloads\Master_Thesis\seller-churn\model_comparison_results_xgb.csv")
 
@@ -48,3 +48,4 @@ plt.savefig("model_comparison_chart_final.png", dpi=300, bbox_inches="tight")
 plt.show()
 
 print("\n✅ Chart created and saved as: model_comparison_chart_final.png")
+
